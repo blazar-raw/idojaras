@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <title>Időjárás előrejelzés</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="container">
+    <h1>Időjárás</h1>
+
+    <input
+        type="text"
+        id="varosInput"
+        placeholder="Varos neve"
+    >
+
+    <div class="dropdown" id="dropdown"></div>
+
+    <button id="keres">
+        Keresés
+    </button>
+
+    <div id="weather">
+        <p>Írd be a város nevét, majd nyomj keresét</p>
+    </div>
+</div>
+
+<div id="ablak" class="rejtett">
+    <div class="rejtett_content" id="modalContent">
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
